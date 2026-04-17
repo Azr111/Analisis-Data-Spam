@@ -1,0 +1,11 @@
+=========================================
+QA CHECKLIST - PROJECT ANALISIS DATA SPAM
+=========================================
+
+[X] REPOSITORY: Struktur folder sudah sesuai standar?
+[X] GIT: Tidak ada file dataset besar yang nyasar masuk ke GitHub?
+[ X CODE: Apakah semua library yang dipakai sudah dicatat (requirements.txt)?
+[X] DATA: Apakah pembersihan data sudah menangani nilai kosong (NULL)?
+[X] DOCS: Apakah file README sudah menjelaskan cara menjalankan proyek?
+
+Status Akhir Minggu 1: [DONE]

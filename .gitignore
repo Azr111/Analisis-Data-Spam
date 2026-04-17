@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+_pycache_/
+*.py[cod]
+*$py.class
+
+# Environments (Virtual Env)
+.venv/
+venv/
+env/
+bin/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+/.ipynb_checkpoints/
+
+# Data (PENTING: Jangan upload dataset besar ke Git)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
